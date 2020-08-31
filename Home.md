@@ -22,9 +22,29 @@ Users
 Estimated time for completion: 2 days (the primary feature requiring the most functionality)
 
 ### Models: 
+Notes
+* Each note will be represented in the notes repository and displayed in the note editor, including:
+  * A title
+  * The template chosen from a pre-determined list
+  * Date that it was last edited
+  * Text/Information saved in the note
 
+Notebooks
+* Notes are compiled into separate 'notebook' repositories
+* Relationships:
+  * has many notes within it's repository
+  * belongs to many notes
+
+Users
+* A user should be listed as the owner of the note(s).
+* Relationships:
+  * has many notes they have created
+  * belongs to many notes
 
 ### End-Points: 
+* /notes/new -- Creates a new note
+* /note:id -- Unique note 
+* /note:id/edit -- Modifies existing note
 
 ### Wireframes:
 <br>
