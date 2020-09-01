@@ -4,11 +4,11 @@ Whatevernote, a clone of Evernote for the 90's teen in all of us, is a site whic
 
 # Whatevernote Wiki
 
-* MVP List
-* Schema
-* Sample State
-* Back-End Routes
-* Front-End Routes
+* [MVP List](https://github.com/Dschulte1982/WhateverNote/wiki/MVP-List)
+* [Schema](https://github.com/Dschulte1982/WhateverNote/wiki/Schema)
+* [Sample State](https://github.com/Dschulte1982/WhateverNote/wiki/Sample-State)
+* [Back-End Routes](https://github.com/Dschulte1982/WhateverNote/wiki/Back-End-Routes)
+* [Front-End Routes](https://github.com/Dschulte1982/WhateverNote/wiki/Front-End-Routes)
 
 # Features:
 
