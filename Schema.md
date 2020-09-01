@@ -14,7 +14,7 @@
 
 # Notes
 
-| Column Name | Data Type |         Details                |
+| Column Name | Data Type |            Details             |
 |-------------|-----------|---------------------------     |
 | id          | integer   | not null, primary key          |
 | title       | string    | optional                       |
@@ -33,20 +33,9 @@
 * has_many tags
 * has_one trash
 
-# Note Templates
-
-| Column Name | Data Type |         Details           |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| type        | string    | not null                  |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
-
-* used in menu function to input pre-defined template into the body of the note
-
 # Notebooks
 
-| Column Name | Data Type |         Details                |
+| Column Name | Data Type |            Details             |
 |-------------|-----------|---------------------------     |
 | id          | integer   | not null, primary key          |
 | name        | string    | not null, indexed, unique      |
@@ -82,3 +71,24 @@
 
 * index on note_id
 * has_one note
+
+# Search / Filters
+
+### No database storage utilized
+
+* Searches through all user notes across all notebooks by attribute values.
+* Filter by attribute keys, tag title, notebook name.
+* Filter by functions: alphabetical A -> Z, Z -> A. 
+
+# Future Features and Functionality
+
+# Note Templates
+
+| Column Name | Data Type |         Details           |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| type        | string    | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+* used in menu function to input pre-defined template into the body of the note
