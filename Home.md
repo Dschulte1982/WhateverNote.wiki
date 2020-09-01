@@ -1,6 +1,6 @@
-Welcome to the Whatevernote Wiki resource!
+**Welcome to the Whatevernote Wiki resource!**
 
-Whatevernote, a clone of Evernote for the 90's teen in all of us, is a site which allows trendy users the ability to create, edit, and track a variety of note-types. Forgot important details you knew you'd need later? As if! Keeping track of important details has never been easier! 
+**Whatevernote, a clone of Evernote for the 90's teen in all of us, is a site which allows trendy users the ability to create, edit, and track a variety of note-types. Forgot important details you knew you'd need later? As if! Keeping track of important details has never been easier!**
 
 # Whatevernote Wiki
 
