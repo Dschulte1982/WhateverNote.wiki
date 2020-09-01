@@ -9,20 +9,21 @@
 | updated_at  | datetime  | not null                  |
 
 * index on email, unique: true
-* has_many notes / notebooks 
+* has_many notes
+* has_many notebooks
 
 # Notes
 
-| Column Name | Data Type |         Details           |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| title       | string    |                           |
-| body        | text      |                           |
-| user_id     | integer   | not null, foreign key     |
-| note_type   | integer   | not null, foreign key     |
-| tag_type    | integer   | foreign key               |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
+| Column Name | Data Type |         Details                |
+|-------------|-----------|---------------------------     |
+| id          | integer   | not null, primary key          |
+| title       | string    | optional                       |
+| body        | text      | optional                       |
+| user_id     | integer   | not null, indexed, foreign key |
+| note_type   | integer   | not null, indexed, foreign key |
+| tag_type    | integer   | indexed, foreign key           |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 * index on note_type
 * index on tag_type (may be null; tag not required)
@@ -41,9 +42,22 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
+* used in menu function to input pre-defined template into the body of the note
+
 # Notebooks
 
+| Column Name | Data Type |         Details                |
+|-------------|-----------|---------------------------     |
+| id          | integer   | not null, primary key          |
+| name        | string    | not null, indexed, unique      |
+| note_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
+* index on name, unique: true
+* index on note_id
+* has_many notes
+* has_one user
 
 # Tags
 
