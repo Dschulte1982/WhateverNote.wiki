@@ -1,1 +1,70 @@
-# In-progress
+# Users
+
+
+| Column Name | Data Type |         Details           |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| email       | string    | not null, indexed, unique |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+* index on email, unique: true
+* has_many notes / notebooks 
+
+# Notes
+
+| Column Name | Data Type |         Details           |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| title       | string    |                           |
+| body        | text      |                           |
+| user_id     | integer   | not null, foreign key     |
+| note_type   | integer   | not null, foreign key     |
+| tag_type    | integer   | foreign key               |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+* index on note_type
+* index on tag_type (may be null; tag not required)
+* index on user_id
+* has_one one user
+* has_one notebook
+* has_many tags
+* has_one trash
+
+# Note Templates
+
+| Column Name | Data Type |         Details           |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| type        | string    | not null                  |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+# Notebooks
+
+
+
+# Tags
+
+| Column Name | Data Type |         Details           |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| title       | string    | not null, unique          |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+* has_many notes
+* unique: true (title)
+
+# Trash
+
+| Column Name | Data Type |         Details           |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| note_id     | integer   | not null, foreign key     |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
+
+* index on note_id
+* has_one note
